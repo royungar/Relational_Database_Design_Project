@@ -1,0 +1,15 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails and Finder metadata
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# OS-generated metadata
+Icon?
+Desktop.ini
+Thumbs.db
